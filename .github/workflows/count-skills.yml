@@ -1,0 +1,18 @@
+name: Update skill counter
+on:
+  push:
+    branches: [main]
+    paths: ["skills/**"]
+permissions:
+  contents: write
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/count-skills.sh
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add README.md SKILLS.md
+          git diff --cached --quiet || (git commit -m "Update skill counter" && git push)
