@@ -37,6 +37,7 @@ See [SKILLS.md](SKILLS.md) for the full list.
 assets/
   icon.svg
   icon.png
+AGENTS.md
 skills/
   <skill-name>/
     SKILL.md
