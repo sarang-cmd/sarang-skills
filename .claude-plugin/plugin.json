@@ -1,5 +1,7 @@
 {
   "name": "sarang-skills",
+  "displayName": "Sarang Skills",
+  "icon": "./assets/icon.png",
   "description": "Sarang's collection of skills. Work in progress.",
   "version": "0.1.0",
   "author": {
@@ -8,5 +10,10 @@
   },
   "homepage": "https://github.com/sarang-cmd/Sarang-Skills",
   "repository": "https://github.com/sarang-cmd/Sarang-Skills",
-  "keywords": ["skills", "design", "ui", "agents"]
+  "keywords": [
+    "skills",
+    "design",
+    "ui",
+    "agents"
+  ]
 }
