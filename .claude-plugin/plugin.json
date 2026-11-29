@@ -1,0 +1,12 @@
+{
+  "name": "sarang-skills",
+  "description": "Sarang's collection of skills. Work in progress.",
+  "version": "0.1.0",
+  "author": {
+    "name": "sarang-cmd",
+    "email": "sar.brawlstars@gmail.com"
+  },
+  "homepage": "https://github.com/sarang-cmd/Sarang-Skills",
+  "repository": "https://github.com/sarang-cmd/Sarang-Skills",
+  "keywords": ["skills", "design", "ui", "agents"]
+}

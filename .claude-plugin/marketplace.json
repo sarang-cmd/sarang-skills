@@ -1,0 +1,24 @@
+{
+  "name": "sarang-skills",
+  "owner": {
+    "name": "sarang-cmd",
+    "email": "sar.brawlstars@gmail.com"
+  },
+  "metadata": {
+    "description": "A collection of skills for AI agents. Work in progress."
+  },
+  "plugins": [
+    {
+      "name": "sarang-skills",
+      "source": "./",
+      "description": "Sarang's collection of skills. Work in progress.",
+      "version": "0.1.0",
+      "author": {
+        "name": "sarang-cmd"
+      },
+      "homepage": "https://github.com/sarang-cmd/Sarang-Skills",
+      "repository": "https://github.com/sarang-cmd/Sarang-Skills",
+      "keywords": ["skills", "design", "ui", "agents"]
+    }
+  ]
+}
